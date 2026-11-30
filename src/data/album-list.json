@@ -1,5 +1,99 @@
 [
   {
+    "artist": "Crowquill",
+    "album": "Slept With Cannula",
+    "cover_url": "https://cdn.albumoftheyear.org/album/2101700-slept-with-cannula_1206506adf425aa64ba.jpg",
+    "genre_tags": [
+      "Mathcore",
+      "Metalcore"
+    ],
+    "score": 80,
+    "score_type": "critic score",
+    "apple_music": "https://geo.music.apple.com/us/album/slept-with-cannula/6807927129?uo=4&at=10l4PB&ct=albumAM",
+    "aoty_url": "https://www.albumoftheyear.org/album/2101700-crowquill-slept-with-cannula.php",
+    "source": "must-hear",
+    "review_count": 1,
+    "taste_label": "Maybe you'll like it",
+    "source_rank": 1,
+    "batch_date": "2026-11-30"
+  },
+  {
+    "artist": "Aesop Rock",
+    "album": "Trouble Mountain",
+    "cover_url": "https://cdn.albumoftheyear.org/album/2029097-trouble-mountain_120411.jpg",
+    "genre_tags": [
+      "Abstract Hip Hop",
+      "East Coast Hip Hop",
+      "Jazz Rap"
+    ],
+    "score": 78,
+    "score_type": "critic score",
+    "apple_music": "https://geo.music.apple.com/be/album/trouble-mountain/6790569121?uo=4&at=10l4PB&ct=albumAM",
+    "aoty_url": "https://www.albumoftheyear.org/album/2029097-aesop-rock-trouble-mountain.php",
+    "source": "must-hear",
+    "review_count": 6,
+    "taste_label": "It's a match",
+    "source_rank": 2,
+    "batch_date": "2026-11-30"
+  },
+  {
+    "artist": "Jane Remover",
+    "album": "Frailty (Deluxe)",
+    "cover_url": "https://cdn.albumoftheyear.org/album/2119810-frailty-deluxe_0921416af58525d8e92.jpg",
+    "genre_tags": [
+      "Glitch Pop",
+      "Indietronica",
+      "Noise Pop"
+    ],
+    "score": 87,
+    "score_type": "user score",
+    "apple_music": "https://geo.music.apple.com/us/album/frailty-deluxe/6831780037?uo=4&at=10l4PB&ct=albumAM",
+    "aoty_url": "https://www.albumoftheyear.org/album/2119810-jane-remover-frailty-deluxe.php",
+    "source": "must-hear",
+    "review_count": 1836,
+    "taste_label": "Just for you",
+    "source_rank": 3,
+    "batch_date": "2026-11-30"
+  },
+  {
+    "artist": "Paulie Swan",
+    "album": "Swans Tomorrow",
+    "cover_url": "https://cdn.albumoftheyear.org/album/2092366-swans-tomorrow_1102416ad89bd1a9448.jpg",
+    "genre_tags": [
+      "Chamber Pop",
+      "Singer-Songwriter",
+      "Chamber Folk"
+    ],
+    "score": 80,
+    "score_type": "user score",
+    "apple_music": "https://geo.music.apple.com/us/album/swans-tomorrow-ep/6822859504?uo=4&at=10l4PB&ct=albumAM",
+    "aoty_url": "https://www.albumoftheyear.org/album/2092366-paulie-swan-swans-tomorrow.php",
+    "source": "must-hear",
+    "review_count": 2180,
+    "taste_label": "It's a match",
+    "source_rank": 4,
+    "batch_date": "2026-11-30"
+  },
+  {
+    "artist": "midwest, post death",
+    "album": "past curfew",
+    "cover_url": "https://cdn.albumoftheyear.org/album/2001669-past-curfew_233513.jpg",
+    "genre_tags": [
+      "Noise Pop",
+      "Slacker Rock",
+      "Emo"
+    ],
+    "score": 81,
+    "score_type": "user score",
+    "apple_music": "https://geo.music.apple.com/nz/album/past-curfew/6828495601?uo=4&at=10l4PB&ct=albumAM",
+    "aoty_url": "https://www.albumoftheyear.org/album/2001669-midwest-post-death-past-curfew.php",
+    "source": "must-hear",
+    "review_count": 1695,
+    "taste_label": "Maybe you'll like it",
+    "source_rank": 5,
+    "batch_date": "2026-11-30"
+  },
+  {
     "artist": "Twisted Teens",
     "album": "The Holy Cross Tigers",
     "cover_url": "https://cdn.albumoftheyear.org/album/2022677-the-holy-cross-tigers_051144.jpg",
@@ -16,25 +110,6 @@
     "review_count": 7,
     "taste_label": "Maybe you'll like it",
     "source_rank": 10,
-    "batch_date": "2026-11-07"
-  },
-  {
-    "artist": "midwest, post death",
-    "album": "past curfew",
-    "cover_url": "https://cdn.albumoftheyear.org/album/2001669-past-curfew_233513.jpg",
-    "genre_tags": [
-      "Noise Pop",
-      "Emo",
-      "Slacker Rock"
-    ],
-    "score": 82,
-    "score_type": "user score",
-    "apple_music": "https://geo.music.apple.com/nz/album/past-curfew/6828495601?uo=4&at=10l4PB&ct=albumAM",
-    "aoty_url": "https://www.albumoftheyear.org/album/2001669-midwest-post-death-past-curfew.php",
-    "source": "must-hear",
-    "review_count": 1142,
-    "taste_label": "Maybe you'll like it",
-    "source_rank": 1,
     "batch_date": "2026-11-07"
   },
   {
